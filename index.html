@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Apology Letter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="overlay-fade"></div>
+  <div class="glow-burst" id="glowBurst"></div>
+
+  <div class="wrapper">
+    <div class="center-card" id="card">
+      <div class="subtitle">A Small note</div>
+      <div class="title">A Letter I Should Have Written Sooner</div>
+
+      <div class="envelope-area">
+        <!-- Envelope -->
+        <div class="envelope-container" id="envelopeContainer">
+          <div class="click-label" id="clickLabel">Click on me</div>
+
+          <div class="envelope" id="envelope">
+            <div class="envelope-border"></div>
+            <div class="envelope-body"></div>
+            <div class="envelope-flap" id="flap">
+              <div class="envelope-seal">❤</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Letter (initially hidden, slides out on click) -->
+        <div class="letter" id="letter">
+          <div class="letter-inner-scroll">
+            <div class="letter-heading">To someone who matters,</div>
+            <div class="letter-date" id="letterDate"></div>
+            <div class="letter-content">
+              <span id="typedText"></span><span class="caret" id="caret"></span>
+            </div>
+            <div class="letter-footer">With sincerity,</div>
+
+            <!-- Question + results (in same scroll area)
+            <div class="question-container" id="questionContainer">
+              <div class="question-text">Will you accept my apology?</div>
+              <div class="btn-row">
+                <button class="btn btn-yes" id="btnYes">Yes</button>
+                <button class="btn btn-no" id="btnNo">No</button>
+              </div>
+              <div class="result-message" id="resultMsg"></div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./index.js"></script>
+</body>
+</html>
