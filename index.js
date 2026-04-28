@@ -16,36 +16,19 @@ const scrollContainer = document.querySelector(".letter-inner-scroll");
 
 /* LETTER TEXT */
 
-const message = ` hi Malkaatique,
+const message = ` Happy Birthday, Marium! 🎉
 
-I've spent a lot of time thinking about everything that happened.
+I hope your special day is filled with joy, laughter, and unforgettable moments. 💖
 
-And the truth is…
+You truly deserve all the happiness in the world for being such a kind and amazing person.
 
-I should have written this much sooner.
+May this year bring you success, good health, and everything your heart wishes for. 🌟
 
-If my work hurt you,
-I truly regret that.
+Keep shining and spreading your beautiful positivity wherever you go.
 
-if you think that i was stalking you,
-i am shameful for that.
+Enjoy every moment of your day to the fullest! 🎂✨
 
-You deserved patience,
-kindness,
-and understanding.
-
-I'm not asking to erase the past.
-
-I'm simply hoping that
-i can move forward
-without any heavy feelings in my hearts.
-
-because after matric we dont know where will we be,
-and in the end i have heavy heart of hurting someone.
-
-so pls forgave me.
-
-Will you accept my apology?`;
+Once again, Happy Birthday and have a fantastic year ahead! 🥳;`
 
 
 /* TYPEWRITER */
